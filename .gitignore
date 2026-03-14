@@ -1,0 +1,7 @@
+venv/
+.venv/
+env/
+reasoner/
+__pycache__/
+*.pyc
+.env

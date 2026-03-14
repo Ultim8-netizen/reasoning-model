@@ -1,0 +1,36 @@
+{
+  // ✅ Keep Pylance practical and lightweight
+  "python.analysis.typeCheckingMode": "basic",
+
+  // 🚫 Silence common false positives and irrelevant warnings
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none",            // e.g. compiled C extensions not found
+    "reportMissingModuleSource": "none",
+    "reportMissingTypeStubs": "none",          // silence stub warnings for binary modules
+    "reportAttributeAccessIssue": "none",      // e.g. "initialize" not known on MetaTrader5
+    "reportCallIssue": "none",                 // e.g. overload issues with pandas .fillna()
+    "reportOptionalMemberAccess": "none",
+    "reportOptionalOperand": "none",
+    "reportOptionalSubscript": "none",         // ✅ silences “Object of type 'None' is not subscriptable”
+    "reportArgumentType": "none",
+    "reportGeneralTypeIssues": "none",
+    "reportRedeclaration": "none",
+    "reportUnusedImport": "none",
+    "reportUnusedVariable": "none",
+    "reportPrivateImportUsage": "none",
+    "reportPossiblyUnboundVariable": "none",
+    "reportInvalidTypeVarUse": "none",
+    "reportOperatorIssue": "none",             // 🧮 silences operator compatibility false positives
+    "reportAssignmentType": "none"             // ✅ silences Path↔str and module↔class assignment type warnings
+  },
+
+  // ⚡ Enhance IntelliSense and autocompletion accuracy
+  "python.analysis.useLibraryCodeForTypes": true,
+  "python.analysis.autoImportCompletions": true,
+
+  // 🧠 Quality of life
+  "editor.formatOnSave": true,
+
+  // 🧩 Use your chosen Python interpreter
+  "python.defaultInterpreterPath": "C:\\Users\\USER\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
+}

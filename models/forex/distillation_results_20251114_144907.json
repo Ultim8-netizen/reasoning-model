@@ -1,0 +1,14 @@
+{
+  "student_accuracy": 0.632673025189533,
+  "student_balanced_acc": 0.6326084209861336,
+  "student_auc": 0.6983056663479292,
+  "ensemble_accuracy": 0.6449009537784299,
+  "ensemble_balanced_acc": 0.6448015643978877,
+  "ensemble_auc": 0.7134260734895626,
+  "accuracy_gap": 0.012193143411754148,
+  "ece": 0.00678284945479813,
+  "brier_score": 0.21903108828032578,
+  "size_mb": 0.9452390670776367,
+  "size_reduction": 211.58668422194307,
+  "num_teachers_loaded": 4
+}

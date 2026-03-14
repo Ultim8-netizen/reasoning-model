@@ -1,0 +1,11 @@
+{
+  "student_accuracy": 0.6055363321799307,
+  "student_balanced_acc": 0.6055363321799307,
+  "ensemble_accuracy": 0.6032295271049596,
+  "ensemble_balanced_acc": 0.6032295271049596,
+  "accuracy_gap": -0.0023068050749711633,
+  "min_recall": 0.46366782006920415,
+  "ece": 0.04098931367422056,
+  "size_mb": 1.3432254791259766,
+  "num_teachers": 5
+}
